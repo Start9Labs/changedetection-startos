@@ -8,7 +8,7 @@ export const current = VersionInfo.of({
 **Upgrade notes**
 
 - \`ftp://\` URLs are no longer allowed for watches by default.
-- Check for watches that use a browser or proxy configured in Settings with a private or reserved address. Those watches stop fetching after the update, even if the connection was already saved.
+- Check for watches that use a browser or proxy configured in Settings with a private or reserved address. Those watches stop fetching after the update, even if the connection was already saved. A watch with no proxy of its own uses the default proxy from Settings, so it stops too; set it to **No proxy** to fetch directly.
 - After a few wrong passwords from the same address, the login page makes you wait 10 seconds.
 
 **Features**
@@ -30,7 +30,7 @@ export const current = VersionInfo.of({
 **Notas de actualización**
 
 - Las URL \`ftp://\` ya no están permitidas por defecto en las vigilancias.
-- Revisa las vigilancias que usen un navegador o proxy configurado en Ajustes con una dirección privada o reservada. Dejarán de obtener datos tras la actualización aunque la conexión ya esté guardada.
+- Revisa las vigilancias que usen un navegador o proxy configurado en Ajustes con una dirección privada o reservada. Dejarán de obtener datos tras la actualización aunque la conexión ya esté guardada. Una vigilancia sin proxy propio usa el proxy predeterminado de Ajustes, así que también se detiene; elige **No proxy** para que obtenga los datos directamente.
 - Tras varias contraseñas incorrectas desde la misma dirección, la página de inicio de sesión hace esperar 10 segundos.
 
 **Funciones**
@@ -52,7 +52,7 @@ export const current = VersionInfo.of({
 **Hinweise zum Update**
 
 - \`ftp://\`-URLs sind für Überwachungen standardmäßig nicht mehr erlaubt.
-- Prüfen Sie Überwachungen, die einen in den Einstellungen konfigurierten Browser oder Proxy mit privater oder reservierter Adresse verwenden. Nach dem Update können diese Überwachungen keine Daten mehr abrufen, auch wenn die Verbindung bereits gespeichert ist.
+- Prüfen Sie Überwachungen, die einen in den Einstellungen konfigurierten Browser oder Proxy mit privater oder reservierter Adresse verwenden. Nach dem Update können diese Überwachungen keine Daten mehr abrufen, auch wenn die Verbindung bereits gespeichert ist. Eine Überwachung ohne eigenen Proxy verwendet den Standard-Proxy aus den Einstellungen und ist daher ebenfalls betroffen; wählen Sie **No proxy**, damit sie direkt abruft.
 - Nach einigen falschen Passwörtern von derselben Adresse lässt die Anmeldeseite 10 Sekunden warten.
 
 **Funktionen**
@@ -74,7 +74,7 @@ export const current = VersionInfo.of({
 **Uwagi dotyczące aktualizacji**
 
 - Adresy \`ftp://\` nie są już domyślnie dozwolone w obserwacjach.
-- Sprawdź, czy obserwacje używają skonfigurowanej w Ustawieniach przeglądarki lub serwera proxy o adresie prywatnym lub zarezerwowanym. Takie obserwacje po aktualizacji przestaną pobierać dane, nawet jeśli połączenie zapisano wcześniej.
+- Sprawdź, czy obserwacje używają skonfigurowanej w Ustawieniach przeglądarki lub serwera proxy o adresie prywatnym lub zarezerwowanym. Takie obserwacje po aktualizacji przestaną pobierać dane, nawet jeśli połączenie zapisano wcześniej. Obserwacja bez własnego proxy używa domyślnego proxy z Ustawień, więc również przestanie działać; wybierz **No proxy**, aby pobierała dane bezpośrednio.
 - Po kilku błędnych hasłach z tego samego adresu strona logowania każe odczekać 10 sekund.
 
 **Funkcje**
@@ -96,7 +96,7 @@ export const current = VersionInfo.of({
 **Notes de mise à jour**
 
 - Les URL \`ftp://\` ne sont plus autorisées par défaut pour les surveillances.
-- Vérifiez les surveillances qui utilisent un navigateur ou un proxy configuré dans les Paramètres avec une adresse privée ou réservée. Elles ne récupéreront plus de données après la mise à jour, même si la connexion a déjà été enregistrée.
+- Vérifiez les surveillances qui utilisent un navigateur ou un proxy configuré dans les Paramètres avec une adresse privée ou réservée. Elles ne récupéreront plus de données après la mise à jour, même si la connexion a déjà été enregistrée. Une surveillance sans proxy propre utilise le proxy par défaut des Paramètres et s'arrête donc aussi ; choisissez **Aucun proxy** pour qu'elle récupère les données directement.
 - Après quelques mots de passe erronés depuis la même adresse, la page de connexion impose une attente de 10 secondes.
 
 **Fonctionnalités**
