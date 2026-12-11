@@ -53,7 +53,9 @@ The package sets the standard LinuxServer user, group, and timezone variables, a
 
 `USE_X_SETTINGS=1` trusts StartOS's forwarded headers, preserving the client-facing scheme and host in MCP OAuth discovery after TLS termination. Plain HTTP access remains HTTP.
 
-`PLAYWRIGHT_DRIVER_URL` selects upstream's Playwright fetcher, so custom WebSocket browser connections work with or without browser steps. Its upstream default, `ws://playwright-chrome:3000`, has no companion service in this package: configure and select a custom browser connection in the application before using browser-backed watches.
+`PLAYWRIGHT_DRIVER_URL` selects upstream's Playwright fetcher for custom WebSocket connections with or without browser steps. Its upstream default, `ws://playwright-chrome:3000`, has no companion service in this package.
+
+The package leaves upstream's private-address restrictions enabled and exposes no override for browsers or proxies configured in Settings. A saved private endpoint can still appear in Settings, but a watch using it fails before fetching. The check uses the effective proxy. A group that overrides the watch takes precedence, followed by the watch's choice, a group fallback, then the system default (the proxy selected in Settings or the first available proxy). **No proxy** disables the proxy only when it is the effective choice.
 
 ## Volume and Data Layout
 
@@ -151,8 +153,8 @@ The practical caveat is size: snapshot history is the bulk of the volume and gro
 2. **A password cannot be read back**, only replaced. Only the hash is stored.
 3. **The password is StartOS's, not the application's own setting.** It is injected as environment and takes precedence over anything set inside the app, so changing it there will not have the effect the user expects.
 4. **The upstream version check is disabled**, so the application will not tell you a newer release exists — updates come through StartOS.
-5. **Watch traffic originates from the server**, and there is no package-level proxy setting; configure one inside the application if it matters.
-6. **Browser-backed watches need an external browser service.** The image includes the Playwright client, but this package provides no browser companion container or driver endpoint. Configure an external browser connection in the application's browser settings before using browser-backed fetching.
+5. **Watch traffic originates from the server.** There is no package-level proxy setting.
+6. **Browser-backed watches need an external browser service.** See [Image and Container Runtime](#image-and-container-runtime) for connection requirements.
 
 ---
 
