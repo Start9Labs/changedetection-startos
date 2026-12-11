@@ -52,7 +52,7 @@ export const current = VersionInfo.of({
 **Hinweise zum Update**
 
 - \`ftp://\`-URLs sind für Überwachungen standardmäßig nicht mehr erlaubt.
-- Prüfen Sie Überwachungen, die einen in den Einstellungen konfigurierten Browser oder Proxy mit privater oder reservierter Adresse verwenden. Nach dem Update können diese Überwachungen keine Daten mehr abrufen, auch wenn die Verbindung bereits gespeichert ist. Eine Überwachung ohne eigenen Proxy verwendet den Standard-Proxy aus den Einstellungen und ist daher ebenfalls betroffen; wählen Sie **No proxy**, damit sie direkt abruft.
+- Prüfen Sie Überwachungen, die einen in den Einstellungen konfigurierten Browser oder Proxy mit privater oder reservierter Adresse verwenden. Nach dem Update können diese Überwachungen keine Daten mehr abrufen, auch wenn die Verbindung bereits gespeichert ist. Eine Überwachung ohne eigenen Proxy verwendet den Standard-Proxy aus den Einstellungen und ist daher ebenfalls betroffen; wählen Sie **Kein Proxy**, damit sie direkt abruft.
 - Nach einigen falschen Passwörtern von derselben Adresse lässt die Anmeldeseite 10 Sekunden warten.
 
 **Funktionen**
@@ -96,7 +96,7 @@ export const current = VersionInfo.of({
 **Notes de mise à jour**
 
 - Les URL \`ftp://\` ne sont plus autorisées par défaut pour les surveillances.
-- Vérifiez les surveillances qui utilisent un navigateur ou un proxy configuré dans les Paramètres avec une adresse privée ou réservée. Elles ne récupéreront plus de données après la mise à jour, même si la connexion a déjà été enregistrée. Une surveillance sans proxy propre utilise le proxy par défaut des Paramètres et s'arrête donc aussi ; choisissez **Aucun proxy** pour qu'elle récupère les données directement.
+- Vérifiez les surveillances qui utilisent un navigateur ou un proxy configuré dans les Paramètres avec une adresse privée ou réservée. Elles ne récupéreront plus de données après la mise à jour, même si la connexion a déjà été enregistrée. Une surveillance sans proxy propre utilise le proxy par défaut des Paramètres et s’arrête donc aussi ; choisissez **Aucun proxy** pour qu’elle récupère les données directement.
 - Après quelques mots de passe erronés depuis la même adresse, la page de connexion impose une attente de 10 secondes.
 
 **Fonctionnalités**
