@@ -8,6 +8,7 @@ export const current = VersionInfo.of({
 **Upgrade notes**
 
 - \`ftp://\` URLs are no longer allowed for watches by default.
+- Check for watches that use a browser or proxy configured in Settings with a private or reserved address. Those watches stop fetching after the update, even if the connection was already saved.
 - After a few wrong passwords from the same address, the login page makes you wait 10 seconds.
 
 **Features**
@@ -19,7 +20,7 @@ export const current = VersionInfo.of({
 
 **Security**
 
-- Private-address limits now also apply at connection time and to proxies or browsers added in Settings
+- Private-address limits now also apply at connection time
 - Login headers and cookies are no longer sent to another site when a watch redirects there
 - Several fixes for script injection in notifications, favicons and the price graph
 
@@ -29,6 +30,7 @@ export const current = VersionInfo.of({
 **Notas de actualización**
 
 - Las URL \`ftp://\` ya no están permitidas por defecto en las vigilancias.
+- Revisa las vigilancias que usen un navegador o proxy configurado en Ajustes con una dirección privada o reservada. Dejarán de obtener datos tras la actualización aunque la conexión ya esté guardada.
 - Tras varias contraseñas incorrectas desde la misma dirección, la página de inicio de sesión hace esperar 10 segundos.
 
 **Funciones**
@@ -40,7 +42,7 @@ export const current = VersionInfo.of({
 
 **Seguridad**
 
-- Los límites de direcciones privadas ahora también se aplican al conectar y a los proxies o navegadores añadidos en Ajustes
+- Los límites de direcciones privadas ahora también se aplican al conectar
 - Los encabezados y cookies de inicio de sesión ya no se envían a otro sitio cuando una vigilancia redirige allí
 - Varias correcciones de inyección de scripts en notificaciones, favicons y el gráfico de precios
 
@@ -50,6 +52,7 @@ export const current = VersionInfo.of({
 **Hinweise zum Update**
 
 - \`ftp://\`-URLs sind für Überwachungen standardmäßig nicht mehr erlaubt.
+- Prüfen Sie Überwachungen, die einen in den Einstellungen konfigurierten Browser oder Proxy mit privater oder reservierter Adresse verwenden. Nach dem Update können diese Überwachungen keine Daten mehr abrufen, auch wenn die Verbindung bereits gespeichert ist.
 - Nach einigen falschen Passwörtern von derselben Adresse lässt die Anmeldeseite 10 Sekunden warten.
 
 **Funktionen**
@@ -61,7 +64,7 @@ export const current = VersionInfo.of({
 
 **Sicherheit**
 
-- Beschränkungen für private Adressen gelten jetzt auch beim Verbindungsaufbau und für in den Einstellungen hinzugefügte Proxys oder Browser
+- Beschränkungen für private Adressen gelten jetzt auch beim Verbindungsaufbau
 - Anmelde-Header und Cookies werden nicht mehr an eine andere Seite gesendet, wenn eine Überwachung dorthin weiterleitet
 - Mehrere Korrekturen gegen Skript-Injektion in Benachrichtigungen, Favicons und dem Preisdiagramm
 
@@ -71,6 +74,7 @@ export const current = VersionInfo.of({
 **Uwagi dotyczące aktualizacji**
 
 - Adresy \`ftp://\` nie są już domyślnie dozwolone w obserwacjach.
+- Sprawdź, czy obserwacje używają skonfigurowanej w Ustawieniach przeglądarki lub serwera proxy o adresie prywatnym lub zarezerwowanym. Takie obserwacje po aktualizacji przestaną pobierać dane, nawet jeśli połączenie zapisano wcześniej.
 - Po kilku błędnych hasłach z tego samego adresu strona logowania każe odczekać 10 sekund.
 
 **Funkcje**
@@ -82,7 +86,7 @@ export const current = VersionInfo.of({
 
 **Bezpieczeństwo**
 
-- Ograniczenia adresów prywatnych obowiązują teraz także podczas łączenia oraz dla serwerów proxy i przeglądarek dodanych w Ustawieniach
+- Ograniczenia adresów prywatnych obowiązują teraz także podczas łączenia
 - Nagłówki logowania i ciasteczka nie są już wysyłane do innej witryny, gdy obserwacja tam przekierowuje
 - Kilka poprawek chroniących przed wstrzykiwaniem skryptów w powiadomieniach, ikonach stron i wykresie cen
 
@@ -92,6 +96,7 @@ export const current = VersionInfo.of({
 **Notes de mise à jour**
 
 - Les URL \`ftp://\` ne sont plus autorisées par défaut pour les surveillances.
+- Vérifiez les surveillances qui utilisent un navigateur ou un proxy configuré dans les Paramètres avec une adresse privée ou réservée. Elles ne récupéreront plus de données après la mise à jour, même si la connexion a déjà été enregistrée.
 - Après quelques mots de passe erronés depuis la même adresse, la page de connexion impose une attente de 10 secondes.
 
 **Fonctionnalités**
@@ -103,7 +108,7 @@ export const current = VersionInfo.of({
 
 **Sécurité**
 
-- Les limites d’adresses privées s’appliquent désormais aussi à la connexion et aux proxys ou navigateurs ajoutés dans les Paramètres
+- Les limites d’adresses privées s’appliquent désormais aussi à la connexion
 - Les en-têtes et cookies de connexion ne sont plus envoyés à un autre site lorsqu’une surveillance y redirige
 - Plusieurs correctifs contre l’injection de scripts dans les notifications, les favicons et le graphique des prix
 
