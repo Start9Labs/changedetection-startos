@@ -55,7 +55,7 @@ The package sets the standard LinuxServer user, group, and timezone variables, a
 
 `PLAYWRIGHT_DRIVER_URL` selects upstream's Playwright fetcher for custom WebSocket connections with or without browser steps. Its upstream default, `ws://playwright-chrome:3000`, has no companion service in this package.
 
-The package leaves upstream's private-address restrictions enabled and exposes no override for browsers or proxies configured in Settings. A saved private endpoint can still appear in Settings, but a watch using it fails before fetching. A watch with no proxy of its own falls back to Settings' default proxy (upstream's `get_preferred_proxy_for_watch`: the chosen system proxy, else the first listed), so a private proxy there stops every such watch; **No proxy** on the watch fetches directly.
+The package leaves upstream's private-address restrictions enabled and exposes no override for browsers or proxies configured in Settings. A saved private endpoint can still appear in Settings, but a watch using it fails before fetching. The check uses the effective proxy. A group that overrides the watch takes precedence, followed by the watch's choice, a group fallback, then the system default (the proxy selected in Settings or the first available proxy). **No proxy** disables the proxy only when it is the effective choice.
 
 ## Volume and Data Layout
 
