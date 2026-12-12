@@ -1,118 +1,88 @@
 import { IMPOSSIBLE, VersionInfo } from '@start9labs/start-sdk'
 
 export const current = VersionInfo.of({
-  version: '0.71.2:0',
+  version: '0.71.3:0',
   releaseNotes: {
-    en_US: `Updated changedetection.io to 0.71.2.
+    en_US: `Updated changedetection.io to 0.71.3.
 
-**Upgrade notes**
+**Fixes**
 
-- \`ftp://\` URLs are no longer allowed for watches by default.
-- Check for watches that use a browser or proxy configured in Settings with a private or reserved address. Those watches stop fetching after the update, even if the connection was already saved. This includes watches that inherit a blocked default proxy. To stop using the proxy, choose **No proxy** on the watch, or on the group if the group overrides the watch's proxy.
-- After a few wrong passwords from the same address, the login page makes you wait 10 seconds.
-
-**Features**
-
-- Pin a watch to the top of the watch list
-- New Status column in the watch list, and a "None" filter for watches in no group
-- Arabic translation and right-to-left layout support
-- Better price parsing for restock monitors
+- The edit page of a watch that uses a plugin processor opens again, and its settings show as saved
+- The Browser Steps and Visual Filter Selector tabs are full width again
+- Settings now warns by name about a saved proxy or browser that is refused for using a private address
 
 **Security**
 
-- Private-address limits now also apply at connection time
-- Login headers and cookies are no longer sent to another site when a watch redirects there
-- Several fixes for script injection in notifications, favicons and the price graph
+- Other websites can no longer read the settings page, including the API key; only the API and RSS feeds accept cross-site requests
+- Several fixes for script injection in RSS feeds and error messages
+- A restored backup can no longer point the app at files outside the watch's folder
+- Browser steps, JavaScript and recorded logins are hidden from MCP clients without the browser permission
 
-[Full release notes](https://github.com/dgtlmoon/changedetection.io/releases/tag/0.71.2)`,
-    es_ES: `Actualizado changedetection.io a 0.71.2.
+[Full release notes](https://github.com/dgtlmoon/changedetection.io/releases/tag/0.71.3)`,
+    es_ES: `Actualizado changedetection.io a 0.71.3.
 
-**Notas de actualización**
+**Correcciones**
 
-- Las URL \`ftp://\` ya no están permitidas por defecto en las vigilancias.
-- Revisa las vigilancias que usen un navegador o proxy configurado en Ajustes con una dirección privada o reservada. Dejarán de obtener datos tras la actualización aunque la conexión ya esté guardada. Esto también afecta a las vigilancias que heredan un proxy predeterminado bloqueado. Para dejar de usar el proxy, elige **No proxy** en la vigilancia o en el grupo si este sustituye el proxy de la vigilancia.
-- Tras varias contraseñas incorrectas desde la misma dirección, la página de inicio de sesión hace esperar 10 segundos.
-
-**Funciones**
-
-- Fijar una vigilancia en la parte superior de la lista
-- Nueva columna de estado en la lista de vigilancias y un filtro "Ninguno" para las vigilancias sin grupo
-- Traducción al árabe y compatibilidad con diseño de derecha a izquierda
-- Mejor interpretación de precios en los monitores de existencias
+- La página de edición de un monitor que usa un procesador de plugin vuelve a abrirse y su configuración se muestra como guardada
+- Las pestañas Browser Steps y Visual Filter Selector vuelven a ocupar todo el ancho
+- La configuración ahora avisa por su nombre de un proxy o navegador guardado que se rechaza por usar una dirección privada
 
 **Seguridad**
 
-- Los límites de direcciones privadas ahora también se aplican al conectar
-- Los encabezados y cookies de inicio de sesión ya no se envían a otro sitio cuando una vigilancia redirige allí
-- Varias correcciones de inyección de scripts en notificaciones, favicons y el gráfico de precios
+- Otros sitios web ya no pueden leer la página de configuración, incluida la clave de API; solo la API y los feeds RSS aceptan solicitudes de otros sitios
+- Varias correcciones de inyección de scripts en los feeds RSS y en los mensajes de error
+- Una copia de seguridad restaurada ya no puede dirigir la aplicación a archivos fuera de la carpeta del monitor
+- Los pasos del navegador, el JavaScript y los inicios de sesión grabados se ocultan a los clientes MCP sin el permiso de navegador
 
-[Notas completas de la versión](https://github.com/dgtlmoon/changedetection.io/releases/tag/0.71.2)`,
-    de_DE: `changedetection.io auf 0.71.2 aktualisiert.
+[Notas completas de la versión](https://github.com/dgtlmoon/changedetection.io/releases/tag/0.71.3)`,
+    de_DE: `changedetection.io auf 0.71.3 aktualisiert.
 
-**Hinweise zum Update**
+**Fehlerbehebungen**
 
-- \`ftp://\`-URLs sind für Überwachungen standardmäßig nicht mehr erlaubt.
-- Prüfen Sie Überwachungen, die einen in den Einstellungen konfigurierten Browser oder Proxy mit privater oder reservierter Adresse verwenden. Nach dem Update können diese Überwachungen keine Daten mehr abrufen, auch wenn die Verbindung bereits gespeichert ist. Das gilt auch für Überwachungen, die einen blockierten Standard-Proxy übernehmen. Wählen Sie **Kein Proxy** in der Überwachung oder in der Gruppe, falls diese den Proxy der Überwachung ersetzt.
-- Nach einigen falschen Passwörtern von derselben Adresse lässt die Anmeldeseite 10 Sekunden warten.
-
-**Funktionen**
-
-- Eine Überwachung oben in der Liste anheften
-- Neue Statusspalte in der Überwachungsliste und ein Filter „Keine“ für Überwachungen ohne Gruppe
-- Arabische Übersetzung und Unterstützung für Rechts-nach-links-Layout
-- Bessere Preiserkennung für Lagerbestands-Monitore
+- Die Bearbeitungsseite einer Überwachung mit einem Plugin-Prozessor öffnet sich wieder, und ihre Einstellungen werden als gespeichert angezeigt
+- Die Tabs Browser Steps und Visual Filter Selector nutzen wieder die volle Breite
+- Die Einstellungen warnen jetzt namentlich vor einem gespeicherten Proxy oder Browser, der wegen einer privaten Adresse abgelehnt wird
 
 **Sicherheit**
 
-- Beschränkungen für private Adressen gelten jetzt auch beim Verbindungsaufbau
-- Anmelde-Header und Cookies werden nicht mehr an eine andere Seite gesendet, wenn eine Überwachung dorthin weiterleitet
-- Mehrere Korrekturen gegen Skript-Injektion in Benachrichtigungen, Favicons und dem Preisdiagramm
+- Andere Websites können die Einstellungsseite samt API-Schlüssel nicht mehr lesen; nur die API und die RSS-Feeds nehmen Anfragen anderer Websites an
+- Mehrere Korrekturen gegen Skript-Injektion in RSS-Feeds und Fehlermeldungen
+- Eine wiederhergestellte Sicherung kann die App nicht mehr auf Dateien außerhalb des Ordners der Überwachung verweisen
+- Browser-Schritte, JavaScript und aufgezeichnete Anmeldungen bleiben für MCP-Clients ohne Browser-Berechtigung verborgen
 
-[Vollständige Versionshinweise](https://github.com/dgtlmoon/changedetection.io/releases/tag/0.71.2)`,
-    pl_PL: `Zaktualizowano changedetection.io do wersji 0.71.2.
+[Vollständige Versionshinweise](https://github.com/dgtlmoon/changedetection.io/releases/tag/0.71.3)`,
+    pl_PL: `Zaktualizowano changedetection.io do wersji 0.71.3.
 
-**Uwagi dotyczące aktualizacji**
+**Poprawki**
 
-- Adresy \`ftp://\` nie są już domyślnie dozwolone w obserwacjach.
-- Sprawdź, czy obserwacje używają skonfigurowanej w Ustawieniach przeglądarki lub serwera proxy o adresie prywatnym lub zarezerwowanym. Takie obserwacje po aktualizacji przestaną pobierać dane, nawet jeśli połączenie zapisano wcześniej. Dotyczy to również obserwacji korzystających z zablokowanego domyślnego serwera proxy. Wybierz **No proxy** w ustawieniach obserwacji lub w ustawieniach grupy, jeśli grupa zastępuje wybór obserwacji.
-- Po kilku błędnych hasłach z tego samego adresu strona logowania każe odczekać 10 sekund.
-
-**Funkcje**
-
-- Przypinanie obserwacji na górze listy
-- Nowa kolumna stanu na liście obserwacji oraz filtr „Brak” dla obserwacji bez grupy
-- Tłumaczenie arabskie i obsługa układu od prawej do lewej
-- Lepsze rozpoznawanie cen w monitorach dostępności
+- Strona edycji obserwacji korzystającej z procesora wtyczki znów się otwiera, a jej ustawienia są pokazywane jako zapisane
+- Karty Browser Steps i Visual Filter Selector znów zajmują pełną szerokość
+- Ustawienia ostrzegają teraz z nazwy o zapisanym proxy lub przeglądarce, które są odrzucane z powodu adresu prywatnego
 
 **Bezpieczeństwo**
 
-- Ograniczenia adresów prywatnych obowiązują teraz także podczas łączenia
-- Nagłówki logowania i ciasteczka nie są już wysyłane do innej witryny, gdy obserwacja tam przekierowuje
-- Kilka poprawek chroniących przed wstrzykiwaniem skryptów w powiadomieniach, ikonach stron i wykresie cen
+- Inne witryny nie mogą już odczytać strony ustawień, w tym klucza API; żądania z innych witryn przyjmują tylko API i kanały RSS
+- Kilka poprawek wstrzykiwania skryptów w kanałach RSS i komunikatach o błędach
+- Przywrócona kopia zapasowa nie może już kierować aplikacji do plików poza folderem obserwacji
+- Kroki przeglądarki, JavaScript i nagrane logowania są ukryte przed klientami MCP bez uprawnienia do przeglądarki
 
-[Pełne informacje o wydaniu](https://github.com/dgtlmoon/changedetection.io/releases/tag/0.71.2)`,
-    fr_FR: `Mise à jour de changedetection.io vers 0.71.2.
+[Pełne informacje o wydaniu](https://github.com/dgtlmoon/changedetection.io/releases/tag/0.71.3)`,
+    fr_FR: `Mise à jour de changedetection.io vers 0.71.3.
 
-**Notes de mise à jour**
+**Corrections**
 
-- Les URL \`ftp://\` ne sont plus autorisées par défaut pour les surveillances.
-- Vérifiez les surveillances qui utilisent un navigateur ou un proxy configuré dans les Paramètres avec une adresse privée ou réservée. Elles ne récupéreront plus de données après la mise à jour, même si la connexion a déjà été enregistrée. Cela vaut aussi pour les surveillances qui héritent d’un proxy par défaut bloqué. Pour ne plus utiliser le proxy, choisissez **Aucun proxy** dans la surveillance, ou dans le groupe si celui-ci remplace le proxy de la surveillance.
-- Après quelques mots de passe erronés depuis la même adresse, la page de connexion impose une attente de 10 secondes.
-
-**Fonctionnalités**
-
-- Épingler une surveillance en haut de la liste
-- Nouvelle colonne de statut dans la liste des surveillances et filtre « Aucun » pour les surveillances sans groupe
-- Traduction en arabe et prise en charge de la mise en page de droite à gauche
-- Meilleure analyse des prix pour les moniteurs de stock
+- La page de modification d’une surveillance qui utilise un processeur de plugin s’ouvre de nouveau, et ses paramètres s’affichent comme enregistrés
+- Les onglets Browser Steps et Visual Filter Selector occupent de nouveau toute la largeur
+- Les paramètres signalent désormais par son nom un proxy ou un navigateur enregistré qui est refusé parce qu’il utilise une adresse privée
 
 **Sécurité**
 
-- Les limites d’adresses privées s’appliquent désormais aussi à la connexion
-- Les en-têtes et cookies de connexion ne sont plus envoyés à un autre site lorsqu’une surveillance y redirige
-- Plusieurs correctifs contre l’injection de scripts dans les notifications, les favicons et le graphique des prix
+- Les autres sites web ne peuvent plus lire la page des paramètres, clé d’API comprise ; seuls l’API et les flux RSS acceptent les requêtes d’autres sites
+- Plusieurs corrections d’injection de scripts dans les flux RSS et les messages d’erreur
+- Une sauvegarde restaurée ne peut plus diriger l’application vers des fichiers hors du dossier de la surveillance
+- Les étapes du navigateur, le JavaScript et les connexions enregistrées sont masqués aux clients MCP sans l’autorisation navigateur
 
-[Notes de version complètes](https://github.com/dgtlmoon/changedetection.io/releases/tag/0.71.2)`,
+[Notes de version complètes](https://github.com/dgtlmoon/changedetection.io/releases/tag/0.71.3)`,
   },
   migrations: {
     up: async ({ effects }) => {},
