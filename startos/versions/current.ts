@@ -1,88 +1,113 @@
 import { IMPOSSIBLE, VersionInfo } from '@start9labs/start-sdk'
 
 export const current = VersionInfo.of({
-  version: '0.71.3:0',
+  version: '0.71.4:0',
   releaseNotes: {
-    en_US: `Updated changedetection.io to 0.71.3.
+    en_US: `Updated changedetection.io to 0.71.4.
+
+**Features**
+
+- Settings has a "Log out all sessions" button
+- Notification activity has a "Failed" tab
 
 **Fixes**
 
-- The edit page of a watch that uses a plugin processor opens again, and its settings show as saved
-- The Browser Steps and Visual Filter Selector tabs are wider again
-- Settings now warns by name about a saved proxy or browser that is refused for using a private address
+- A notification refused for a setting is retried at startup once the setting is fixed
+- The watch list loads much faster with very many watches
+- A check that never finishes fetching is stopped after 5 minutes instead of holding up other watches
+- Large pages checked with XPath filters no longer freeze the app after each check
 
 **Security**
 
-- Browser scripts on other origins can no longer read Settings or its API key; only RSS feeds and the API (when it requires a key) still allow cross-origin reads
-- Several fixes for script injection in RSS feeds and error messages
-- A restored backup can no longer point the app at files outside the watch's folder
-- Browser steps, JavaScript and recorded logins are hidden from MCP clients without the browser permission
+- Several fixes for script injection in the difference view, notifications and the edit page
+- Notification headers and payload values are hidden in notification activity and from MCP clients
+- Templates can no longer exhaust memory or run without end
 
-[Full release notes](https://github.com/dgtlmoon/changedetection.io/releases/tag/0.71.3)`,
-    es_ES: `Actualizado changedetection.io a 0.71.3.
+[Full release notes](https://github.com/dgtlmoon/changedetection.io/releases/tag/0.71.4)`,
+    es_ES: `Actualizado changedetection.io a 0.71.4.
+
+**Novedades**
+
+- La configuración tiene un botón "Log out all sessions" para cerrar todas las sesiones
+- La actividad de notificaciones tiene una pestaña "Failed" con las fallidas
 
 **Correcciones**
 
-- La página de edición de un monitor que usa un procesador de plugin vuelve a abrirse y su configuración se muestra como guardada
-- Las pestañas Browser Steps y Visual Filter Selector vuelven a ser más anchas
-- La configuración ahora avisa por su nombre de un proxy o navegador guardado que se rechaza por usar una dirección privada
+- Una notificación rechazada por una configuración se reintenta al iniciar una vez corregida la configuración
+- La lista de monitores carga mucho más rápido con muchísimos monitores
+- Una comprobación que nunca termina de descargar se detiene a los 5 minutos en lugar de bloquear a los demás monitores
+- Las páginas grandes comprobadas con filtros XPath ya no congelan la aplicación tras cada comprobación
 
 **Seguridad**
 
-- Los scripts de otros orígenes ya no pueden leer la página de configuración ni su clave de API; en el navegador, solo los feeds RSS y la API (cuando exige una clave) permiten lecturas desde otros orígenes
-- Varias correcciones de inyección de scripts en los feeds RSS y en los mensajes de error
-- Una copia de seguridad restaurada ya no puede dirigir la aplicación a archivos fuera de la carpeta del monitor
-- Los pasos del navegador, el JavaScript y los inicios de sesión grabados se ocultan a los clientes MCP sin el permiso de navegador
+- Varias correcciones de inyección de scripts en la vista de diferencias, las notificaciones y la página de edición
+- Los valores de cabeceras y contenido de las notificaciones se ocultan en la actividad de notificaciones y a los clientes MCP
+- Las plantillas ya no pueden agotar la memoria ni ejecutarse sin fin
 
-[Notas completas de la versión](https://github.com/dgtlmoon/changedetection.io/releases/tag/0.71.3)`,
-    de_DE: `changedetection.io auf 0.71.3 aktualisiert.
+[Notas completas de la versión](https://github.com/dgtlmoon/changedetection.io/releases/tag/0.71.4)`,
+    de_DE: `changedetection.io auf 0.71.4 aktualisiert.
+
+**Neuerungen**
+
+- Die Einstellungen haben eine Schaltfläche "Log out all sessions", die alle Sitzungen abmeldet
+- Die Benachrichtigungsaktivität hat einen Tab "Failed" für fehlgeschlagene Benachrichtigungen
 
 **Fehlerbehebungen**
 
-- Die Bearbeitungsseite einer Überwachung mit einem Plugin-Prozessor öffnet sich wieder, und ihre Einstellungen werden als gespeichert angezeigt
-- Die Tabs Browser Steps und Visual Filter Selector sind wieder breiter
-- Die Einstellungen warnen jetzt namentlich vor einem gespeicherten Proxy oder Browser, der wegen einer privaten Adresse abgelehnt wird
+- Eine wegen einer Einstellung abgelehnte Benachrichtigung wird beim Start erneut versucht, sobald die Einstellung korrigiert ist
+- Die Überwachungsliste lädt bei sehr vielen Überwachungen deutlich schneller
+- Eine Prüfung, deren Abruf nie endet, wird nach 5 Minuten abgebrochen, statt andere Überwachungen aufzuhalten
+- Große Seiten mit XPath-Filtern frieren die App nach jeder Prüfung nicht mehr ein
 
 **Sicherheit**
 
-- Skripte mit anderem Ursprung können die Einstellungsseite samt API-Schlüssel nicht mehr lesen; nur RSS-Feeds und die API (wenn sie einen Schlüssel verlangt) erlauben solche Lesezugriffe im Browser weiterhin
-- Mehrere Korrekturen gegen Skript-Injektion in RSS-Feeds und Fehlermeldungen
-- Eine wiederhergestellte Sicherung kann die App nicht mehr auf Dateien außerhalb des Ordners der Überwachung verweisen
-- Browser-Schritte, JavaScript und aufgezeichnete Anmeldungen bleiben für MCP-Clients ohne Browser-Berechtigung verborgen
+- Mehrere Korrekturen gegen Skript-Injektion in der Differenzansicht, in Benachrichtigungen und auf der Bearbeitungsseite
+- Header- und Nutzdatenwerte von Benachrichtigungen werden in der Benachrichtigungsaktivität und vor MCP-Clients verborgen
+- Vorlagen können den Speicher nicht mehr erschöpfen oder endlos laufen
 
-[Vollständige Versionshinweise](https://github.com/dgtlmoon/changedetection.io/releases/tag/0.71.3)`,
-    pl_PL: `Zaktualizowano changedetection.io do wersji 0.71.3.
+[Vollständige Versionshinweise](https://github.com/dgtlmoon/changedetection.io/releases/tag/0.71.4)`,
+    pl_PL: `Zaktualizowano changedetection.io do wersji 0.71.4.
+
+**Nowości**
+
+- Ustawienia mają przycisk "Log out all sessions", który wylogowuje wszystkie sesje
+- Aktywność powiadomień ma kartę "Failed" z nieudanymi powiadomieniami
 
 **Poprawki**
 
-- Strona edycji obserwacji korzystającej z procesora wtyczki znów się otwiera, a jej ustawienia są pokazywane jako zapisane
-- Karty Browser Steps i Visual Filter Selector znów są szersze
-- Ustawienia ostrzegają teraz z nazwy o zapisanym proxy lub przeglądarce, które są odrzucane z powodu adresu prywatnego
+- Powiadomienie odrzucone z powodu ustawienia jest ponawiane przy starcie po poprawieniu ustawienia
+- Lista obserwacji ładuje się znacznie szybciej przy bardzo wielu obserwacjach
+- Sprawdzenie, którego pobieranie nigdy się nie kończy, jest przerywane po 5 minutach zamiast blokować inne obserwacje
+- Duże strony sprawdzane filtrami XPath nie zamrażają już aplikacji po każdym sprawdzeniu
 
 **Bezpieczeństwo**
 
-- Skrypty z innych źródeł nie mogą już odczytać strony ustawień ani klucza API; tylko kanały RSS i API (gdy wymaga klucza) nadal pozwalają na taki odczyt w przeglądarce
-- Kilka poprawek wstrzykiwania skryptów w kanałach RSS i komunikatach o błędach
-- Przywrócona kopia zapasowa nie może już kierować aplikacji do plików poza folderem obserwacji
-- Kroki przeglądarki, JavaScript i nagrane logowania są ukryte przed klientami MCP bez uprawnienia do przeglądarki
+- Kilka poprawek wstrzykiwania skryptów w widoku różnic, powiadomieniach i na stronie edycji
+- Wartości nagłówków i treści powiadomień są ukryte w aktywności powiadomień i przed klientami MCP
+- Szablony nie mogą już wyczerpać pamięci ani działać bez końca
 
-[Pełne informacje o wydaniu](https://github.com/dgtlmoon/changedetection.io/releases/tag/0.71.3)`,
-    fr_FR: `Mise à jour de changedetection.io vers 0.71.3.
+[Pełne informacje o wydaniu](https://github.com/dgtlmoon/changedetection.io/releases/tag/0.71.4)`,
+    fr_FR: `Mise à jour de changedetection.io vers 0.71.4.
+
+**Nouveautés**
+
+- Les paramètres ont un bouton "Log out all sessions" qui déconnecte toutes les sessions
+- L’activité des notifications a un onglet "Failed" pour les notifications en échec
 
 **Corrections**
 
-- La page de modification d’une surveillance qui utilise un processeur de plugin s’ouvre de nouveau, et ses paramètres s’affichent comme enregistrés
-- Les onglets Browser Steps et Visual Filter Selector sont de nouveau plus larges
-- Les paramètres signalent désormais par son nom un proxy ou un navigateur enregistré qui est refusé parce qu’il utilise une adresse privée
+- Une notification refusée à cause d’un paramètre est retentée au démarrage une fois le paramètre corrigé
+- La liste des surveillances se charge bien plus vite avec un très grand nombre de surveillances
+- Une vérification dont le téléchargement ne se termine jamais est arrêtée après 5 minutes au lieu de bloquer les autres surveillances
+- Les grandes pages vérifiées avec des filtres XPath ne figent plus l’application après chaque vérification
 
 **Sécurité**
 
-- Les scripts d’autres origines ne peuvent plus lire la page des paramètres ni sa clé d’API ; seuls les flux RSS et l’API (lorsqu’elle exige une clé) autorisent encore la lecture depuis une autre origine dans le navigateur
-- Plusieurs corrections d’injection de scripts dans les flux RSS et les messages d’erreur
-- Une sauvegarde restaurée ne peut plus diriger l’application vers des fichiers hors du dossier de la surveillance
-- Les étapes du navigateur, le JavaScript et les connexions enregistrées sont masqués aux clients MCP sans l’autorisation navigateur
+- Plusieurs corrections d’injection de scripts dans la vue des différences, les notifications et la page de modification
+- Les valeurs des en-têtes et du contenu des notifications sont masquées dans l’activité des notifications et aux clients MCP
+- Les modèles ne peuvent plus épuiser la mémoire ni s’exécuter sans fin
 
-[Notes de version complètes](https://github.com/dgtlmoon/changedetection.io/releases/tag/0.71.3)`,
+[Notes de version complètes](https://github.com/dgtlmoon/changedetection.io/releases/tag/0.71.4)`,
   },
   migrations: {
     up: async ({ effects }) => {},
