@@ -16,7 +16,7 @@ export const manifest = setupManifest({
       source: {
         dockerBuild: {
           buildArgs: {
-            IMAGE: 'lscr.io/linuxserver/changedetection.io:0.71.4-ls331',
+            IMAGE: 'lscr.io/linuxserver/changedetection.io:0.71.5-ls332',
           },
         },
       },
